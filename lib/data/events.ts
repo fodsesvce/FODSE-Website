@@ -5,6 +5,22 @@ export const eventsData = {
   events: [
     {
   id: 1,
+  title: "HackRise",
+  subtitle: "Hackathon Mentorship",
+  timeline: "24 August 2026",
+  collaborators: null,
+  image: "/events/hackrise.png",
+  website: "https://hackrise.fodse.in/",
+  description:
+    "A mentorship initiative by FODSE designed to guide participants through the hackathon journey, from ideation and problem understanding to solution development.",
+  highlights: [
+    "Expert mentorship and guidance",
+    "Idea refinement and solution development",
+    "Build confidence for competitive hackathons",
+  ],
+},
+    {
+  id: 2,
   title: "HeatCode 2026",
   subtitle: "Batch 2026–2027 • Event Starts",
   timeline: "8–9 August 2026",
@@ -23,7 +39,7 @@ export const eventsData = {
 },
     {
       
-      id: 2,
+      id: 3,
       title: "United Nations Day ML Challenge",
       timeline: null,
       collaborators: null,
@@ -34,7 +50,7 @@ export const eventsData = {
       ],
     },
     {
-      id: 3,
+      id: 4,
       title: "Workshop on Essential Azure",
       timeline: null,
       collaborators: null,
@@ -45,7 +61,7 @@ export const eventsData = {
       ],
     },
     {
-      id: 4,
+      id: 5,
       title: "Peer-to-Peer Mentorship Programme (Advanced)",
       timeline: null,
       collaborators: null,
@@ -56,7 +72,7 @@ export const eventsData = {
       ],
     },
     {
-      id: 5,
+      id: 6,
       title: "Ease The Error 6.0",
       timeline: "March 16th & 17th, 2025",
       collaborators: null,
@@ -67,7 +83,7 @@ export const eventsData = {
       ],
     },
     {
-      id: 6,
+      id: 7,
       title: "Mentorship Program (Python & Data Science Basics)",
       timeline: null,
       collaborators: null,
@@ -78,7 +94,7 @@ export const eventsData = {
       ],
     },
     {
-      id: 7,
+      id: 8,
       title: "Viz-A-Thon: The Art of Visual Data",
       timeline: "October 27th, 2023",
       collaborators: null,
@@ -89,7 +105,7 @@ export const eventsData = {
       ],
     },
     {
-      id: 8,
+      id: 9,
       title: "Scraper's Soiree",
       timeline: null,
       collaborators: null,

@@ -9,7 +9,7 @@ import SplashProvider from "@/components/SplashProvider";
 
 export const metadata: Metadata = {
   title: {
-    default: "FODSE — Forum of Data Science Engineers | SVCE",
+    default: "FODSE - Forum of Data Science Engineers | SVCE",
     template: "%s | FODSE",
   },
   description:
@@ -24,7 +24,7 @@ export const metadata: Metadata = {
     "Student Community",
   ],
   openGraph: {
-    title: "FODSE — Forum of Data Science Engineers",
+    title: "FODSE - Forum of Data Science Engineers",
     description:
       "SVCE's premier community for students driven by curiosity in Data Science, ML, AI, and Analytics.",
     type: "website",

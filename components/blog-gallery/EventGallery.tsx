@@ -18,7 +18,7 @@ type Props = {
 
 export default function EventGallery({ event }: Props) {
   return (
-    <main className="min-h-screen bg-background-alt">
+    <main className="min-h-screen bg-background">
       {/* ---------------- HERO ---------------- */}
 
       <section className="pt-32 pb-20">

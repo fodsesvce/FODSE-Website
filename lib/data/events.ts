@@ -5,22 +5,6 @@ export const eventsData = {
   events: [
     {
   id: 1,
-  title: "HackRise",
-  subtitle: "Hackathon Mentorship",
-  timeline: "24 August 2026",
-  collaborators: null,
-  image: "/events/hackrise.png",
-  website: "https://hackrise.fodse.in/",
-  description:
-    "A mentorship initiative by FODSE designed to guide participants through the hackathon journey, from ideation and problem understanding to solution development.",
-  highlights: [
-    "Expert mentorship and guidance",
-    "Idea refinement and solution development",
-    "Build confidence for competitive hackathons",
-  ],
-},
-    {
-  id: 2,
   title: "HeatCode 2026",
   subtitle: "Batch 2026–2027 • Event Starts",
   timeline: "8–9 August 2026",
@@ -37,6 +21,23 @@ export const eventsData = {
     "Cash Prizes & Participation Certificates",
   ],
 },
+    {
+  id: 2,
+  title: "HackRise",
+  subtitle: "Hackathon Mentorship",
+  timeline: "24 August 2026",
+  collaborators: null,
+  image: "/events/hackrise.png",
+  website: "https://hackrise.fodse.in/",
+  description:
+    "A mentorship initiative by FODSE designed to guide participants through the hackathon journey, from ideation and problem understanding to solution development.",
+  highlights: [
+    "Expert mentorship and guidance",
+    "Idea refinement and solution development",
+    "Build confidence for competitive hackathons",
+  ],
+},
+    
     {
       
       id: 3,

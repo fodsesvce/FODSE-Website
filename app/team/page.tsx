@@ -4,7 +4,7 @@ import TeamTabs from "@/components/team/TeamTabs";
 export const metadata: Metadata = {
   title: "Team",
   description:
-    "Meet the passionate students behind FODSE — the 2026–2027 core team driving innovation at SVCE's Data Science Club.",
+    "Meet the passionate students behind FODSE - the 2026–2027 core team driving innovation at SVCE's Data Science Club.",
 };
 
 export default function TeamPage() {

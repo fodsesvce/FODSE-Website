@@ -5,7 +5,7 @@ import { eventsData } from "@/lib/data/events";
 export const metadata: Metadata = {
   title: "Events",
   description:
-    "Explore all events hosted by FODSE — from hackathons and workshops to mentorship programs and inaugural ceremonies.",
+    "Explore all events hosted by FODSE - from hackathons and workshops to mentorship programs and inaugural ceremonies.",
 };
 
 export default function EventsPage() {

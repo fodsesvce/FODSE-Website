@@ -6,7 +6,7 @@ import Highlights from "@/components/home/Highlights";
 import CTA from "@/components/home/CTA";
 
 export const metadata: Metadata = {
-  title: "FODSE — Forum of Data Science Engineers | SVCE",
+  title: "FODSE - Forum of Data Science Engineers | SVCE",
   description:
     "FODSE is SVCE's premier community for students driven by curiosity in Data Science, Machine Learning, Artificial Intelligence, and Analytics.",
 };

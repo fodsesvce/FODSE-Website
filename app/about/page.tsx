@@ -9,7 +9,7 @@ import JoinUs from "@/components/about/JoinUs";
 export const metadata: Metadata = {
   title: "About",
   description:
-    "Learn about the story, vision, mission, and objectives of FODSE — the Forum of Data Science Engineers at SVCE.",
+    "Learn about the story, vision, mission, and objectives of FODSE - the Forum of Data Science Engineers at SVCE.",
 };
 
 export default function AboutPage() {

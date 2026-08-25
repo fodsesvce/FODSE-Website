@@ -12,8 +12,10 @@ export const metadata: Metadata = {
     default: "FODSE - Forum of Data Science Engineers | SVCE",
     template: "%s | FODSE",
   },
+
   description:
     "FODSE is the official Data Science Club of Sri Venkateswara College of Engineering (SVCE). We bring together learners, builders, and thinkers driven by Data Science, Machine Learning, AI, and Analytics.",
+
   keywords: [
     "FODSE",
     "Data Science",
@@ -23,8 +25,15 @@ export const metadata: Metadata = {
     "AI Club",
     "Student Community",
   ],
+
+  icons: {
+    icon: "/favicon.png",
+    shortcut: "/favicon.png",
+    apple: "/favicon.png",
+  },
+
   openGraph: {
-    title: "FODSE - Forum of Data Science Engineers",
+    title: "FODSE — Forum of Data Science Engineers",
     description:
       "SVCE's premier community for students driven by curiosity in Data Science, ML, AI, and Analytics.",
     type: "website",

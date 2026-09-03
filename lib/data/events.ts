@@ -37,10 +37,28 @@ export const eventsData = {
     "Build confidence for competitive hackathons",
   ],
 },
+
+  {
+  id: 3,
+  title: "Data Premier League",
+  subtitle: "Technical League",
+  timeline: "September 2026",
+  collaborators: null,
+  image: "/events/dpl.jpeg",
+  website: "https://dpl.fodse.in/",
+  description:
+    "A competitive online technical league by FODSE where participants register individually, get shortlisted, and compete through a team auction before taking on data-driven technical challenges as five-member squads.",
+  highlights: [
+    "Individual registration and participant shortlisting",
+    "Team formation through a live auction",
+    "Five-member squads competing in technical challenges",
+    "Data-driven problem solving, strategy and teamwork",
+  ],
+},
     
     {
       
-      id: 3,
+      id: 4,
       title: "United Nations Day ML Challenge",
       timeline: null,
       collaborators: null,
@@ -51,7 +69,7 @@ export const eventsData = {
       ],
     },
     {
-      id: 4,
+      id: 5,
       title: "Workshop on Essential Azure",
       timeline: null,
       collaborators: null,
@@ -62,7 +80,7 @@ export const eventsData = {
       ],
     },
     {
-      id: 5,
+      id: 6,
       title: "Peer-to-Peer Mentorship Programme (Advanced)",
       timeline: null,
       collaborators: null,
@@ -73,7 +91,7 @@ export const eventsData = {
       ],
     },
     {
-      id: 6,
+      id: 7,
       title: "Ease The Error 6.0",
       timeline: "March 16th & 17th, 2025",
       collaborators: null,
@@ -84,7 +102,7 @@ export const eventsData = {
       ],
     },
     {
-      id: 7,
+      id: 8,
       title: "Mentorship Program (Python & Data Science Basics)",
       timeline: null,
       collaborators: null,
@@ -95,7 +113,7 @@ export const eventsData = {
       ],
     },
     {
-      id: 8,
+      id: 9,
       title: "Viz-A-Thon: The Art of Visual Data",
       timeline: "October 27th, 2023",
       collaborators: null,
@@ -106,7 +124,7 @@ export const eventsData = {
       ],
     },
     {
-      id: 9,
+      id: 10,
       title: "Scraper's Soiree",
       timeline: null,
       collaborators: null,

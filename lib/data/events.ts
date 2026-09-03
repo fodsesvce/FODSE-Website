@@ -3,22 +3,22 @@ export const eventsData = {
   subheading:
     "From hands-on technical workshops to massive competitive hackathons, dive into the events that drive innovation and collaboration at FODSE.",
   events: [
-    {
-  id: 1,
-  title: "HeatCode 2026",
-  subtitle: "Batch 2026–2027 • Event Starts",
-  timeline: "8–9 August 2026",
-  collaborators: "null",
-  image: "/events/heatcode.jpeg",
-  website: "https://heatcode-eight.vercel.app",
-  description:
-    "HeatCode 2026 is FODSE's Machine Learning competition that brings together students to solve real-world AI and ML challenges through the official Kaggle platform.",
 
+  {
+  id: 1,
+  title: "Data Premier League",
+  subtitle: "Technical League",
+  timeline: "September 2026",
+  collaborators: null,
+  image: "/events/dpl.jpeg",
+  website: "https://dpl.fodse.in/",
+  description:
+    "A competitive online technical league by FODSE where participants register individually, get shortlisted, and compete through a team auction before taking on data-driven technical challenges as five-member squads.",
   highlights: [
-    "Online Machine Learning Competition",
-    "Official Kaggle Challenge",
-    "Teams of Two",
-    "Cash Prizes & Participation Certificates",
+    "Individual registration and participant shortlisting",
+    "Team formation through a live auction",
+    "Five-member squads competing in technical challenges",
+    "Data-driven problem solving, strategy and teamwork",
   ],
 },
     {
@@ -37,25 +37,24 @@ export const eventsData = {
     "Build confidence for competitive hackathons",
   ],
 },
-
   {
   id: 3,
-  title: "Data Premier League",
-  subtitle: "Technical League",
-  timeline: "September 2026",
-  collaborators: null,
-  image: "/events/dpl.jpeg",
-  website: "https://dpl.fodse.in/",
+  title: "HeatCode 2026",
+  subtitle: "Batch 2026–2027 • Event Starts",
+  timeline: "8–9 August 2026",
+  collaborators: "null",
+  image: "/events/heatcode.jpeg",
+  website: "https://heatcode-eight.vercel.app",
   description:
-    "A competitive online technical league by FODSE where participants register individually, get shortlisted, and compete through a team auction before taking on data-driven technical challenges as five-member squads.",
+    "HeatCode 2026 is FODSE's Machine Learning competition that brings together students to solve real-world AI and ML challenges through the official Kaggle platform.",
+
   highlights: [
-    "Individual registration and participant shortlisting",
-    "Team formation through a live auction",
-    "Five-member squads competing in technical challenges",
-    "Data-driven problem solving, strategy and teamwork",
+    "Online Machine Learning Competition",
+    "Official Kaggle Challenge",
+    "Teams of Two",
+    "Cash Prizes & Participation Certificates",
   ],
 },
-    
     {
       
       id: 4,

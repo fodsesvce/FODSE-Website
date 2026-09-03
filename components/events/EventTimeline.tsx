@@ -182,19 +182,31 @@ className="group relative h-[620px] rounded-3xl overflow-hidden bg-surface borde
                     </p>
 
                     {event.highlights.length > 0 && (
-                      <div className="opacity-0 group-hover:opacity-100 transition-opacity duration-300 delay-150">
-                        <span
-                          className="text-[10px] font-extrabold tracking-widest uppercase block mb-1.5"
-                          style={{ color: '#2563EB' }}
-                        >
-                          Key Outcome
-                        </span>
-                        <p className="text-xs font-semibold leading-relaxed flex items-start gap-1.5" style={{ color: '#059669' }}>
-                          <span className="mt-0.5 w-1.5 h-1.5 rounded-full flex-shrink-0" style={{ backgroundColor: '#059669' }} />
-                          {event.highlights[0]}
-                        </p>
-                      </div>
-                    )}
+  <div className="opacity-0 group-hover:opacity-100 transition-opacity duration-300 delay-150">
+    <span
+      className="text-[10px] font-extrabold tracking-widest uppercase block mb-2"
+      style={{ color: "#2563EB" }}
+    >
+      Key Outcomes
+    </span>
+
+    <div className="space-y-2">
+      {event.highlights.map((highlight, index) => (
+        <div
+          key={index}
+          className="text-xs font-semibold leading-relaxed flex items-start gap-2"
+          style={{ color: "#059669" }}
+        >
+          <span
+            className="mt-1 w-1.5 h-1.5 rounded-full flex-shrink-0"
+            style={{ backgroundColor: "#059669" }}
+          />
+          <span>{highlight}</span>
+        </div>
+      ))}
+    </div>
+  </div>
+)}
                   </div>
 
                   <div className="opacity-0 group-hover:opacity-100 transition-opacity duration-300 delay-200">

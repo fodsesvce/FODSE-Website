@@ -15,6 +15,7 @@ type Event = {
 
   image?: string;
   website?: string;
+  category?: string;
 };
 
 type Props = {
@@ -125,7 +126,7 @@ className="group relative h-[620px] rounded-3xl overflow-hidden bg-surface borde
                   <div className="space-y-3">
                     <div className="flex items-center gap-2 text-xs font-semibold text-accent-light uppercase tracking-wider">
                       <Sparkles size={12} />
-                      <span>{event.collaborators ? "Collaboration" : "Internal Event"}</span>
+                      <span>{event.category || (event.collaborators ? "Collaboration" : "Internal Event")}</span>
                     </div>
                     <div>
   <h4 className="font-display text-lg font-bold text-text-primary leading-snug group-hover:text-accent-light transition-colors duration-200">

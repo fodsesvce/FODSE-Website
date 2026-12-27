@@ -8,6 +8,7 @@ export const eventsData = {
     id: 1,
     title: "Ease The Error 7.0",
     subtitle: "24-Hour Hackathon",
+    category: "Inter-College Event",
     timeline: "27 Dec 2026 – Jan 2027",
     collaborators: null,
     image: "/events/ete7.jpg",

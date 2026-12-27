@@ -5,7 +5,24 @@ export const eventsData = {
   events: [
 
   {
-  id: 1,
+    id: 1,
+    title: "Ease The Error 7.0",
+    subtitle: "24-Hour Hackathon",
+    timeline: "27 Dec 2026 – Jan 2027",
+    collaborators: null,
+    image: "/events/ete7.jpg",
+    website: "https://ete7.fodse.in/",
+    description:
+      "Ease The Error 7.0 (ETE 007) is FODSE's 7th edition 24-hour hackathon at SVCE, bringing innovative minds together to identify real-world challenges and build practical, technology-driven solutions.",
+    highlights: [
+      "Registration open: 27 Dec 2026 – 20 Jan 2027",
+      "Online screening: 21 – 27 Jan 2027",
+      "Round 1 results: 30 Jan 2027",
+      "On-site 24-hour hackathon for shortlisted teams",
+    ],
+  },
+  {
+  id: 2,
   title: "Data Premier League",
   subtitle: "Technical League",
   timeline: "September 2026",
@@ -22,7 +39,7 @@ export const eventsData = {
   ],
 },
     {
-  id: 2,
+  id: 3,
   title: "HackRise",
   subtitle: "Hackathon Mentorship",
   timeline: "24 August 2026",
@@ -38,7 +55,7 @@ export const eventsData = {
   ],
 },
   {
-  id: 3,
+  id: 4,
   title: "HeatCode 2026",
   subtitle: "Batch 2026–2027 • Event Starts",
   timeline: "8–9 August 2026",
@@ -57,7 +74,7 @@ export const eventsData = {
 },
     {
       
-      id: 4,
+      id: 5,
       title: "United Nations Day ML Challenge",
       timeline: null,
       collaborators: null,
@@ -68,7 +85,7 @@ export const eventsData = {
       ],
     },
     {
-      id: 5,
+      id: 6,
       title: "Workshop on Essential Azure",
       timeline: null,
       collaborators: null,
@@ -79,7 +96,7 @@ export const eventsData = {
       ],
     },
     {
-      id: 6,
+      id: 7,
       title: "Peer-to-Peer Mentorship Programme (Advanced)",
       timeline: null,
       collaborators: null,
@@ -87,17 +104,6 @@ export const eventsData = {
         "A collaborative environment where mentees learned about data science and machine learning from experienced seniors. Participants engaged in hands-on projects that allowed them to apply their knowledge to real-world scenarios, moving well beyond traditional tutorials.",
       highlights: [
         "Personalized support, portfolio building, and active networking within a vibrant community of like-minded data enthusiasts at FODSE, complete with achievement certificates.",
-      ],
-    },
-    {
-      id: 7,
-      title: "Ease The Error 6.0",
-      timeline: "March 16th & 17th, 2025",
-      collaborators: null,
-      description:
-        "A massive 24-hour inter-college Hackathon where teams pushed themselves to innovate new models and solutions for challenging problem statements.",
-      highlights: [
-        "24 hours of continuous coding, direct technical mentoring and progress surveys from club alumni and mentors, concluding with food, refreshments, cash prizes, and certificates.",
       ],
     },
     {
